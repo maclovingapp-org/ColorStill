@@ -1,0 +1,756 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0233A2B6B496A83F9379B5FF /* Benchmark.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1429784035EC480DB6B5B467 /* Benchmark.swift */; };
+		076F45E9B812EA461C9011FA /* ColorFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0353CECFA50F7BC5C114FAD6 /* ColorFormatter.swift */; };
+		16EB7884759AE826445DBC41 /* ColorFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 892A1B5D7B63CE8ABF40353C /* ColorFormat.swift */; };
+		19DC534F627C685D503D77FC /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7580E3F30A6AF1500F5C6EA2 /* AppModel.swift */; };
+		1A6EE5572671EE22DC5FC31A /* Contrast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75024E7F425DFC393C012F35 /* Contrast.swift */; };
+		2345F9985D2434BEB993006B /* ColorMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96D193DC28146CCFDB381AEB /* ColorMath.swift */; };
+		29458206169912B80CD1FBFE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA118D339E3451DE6B84FC12 /* AppDelegate.swift */; };
+		2F2B335B26516F2428E31A93 /* ColorValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44779E6CE319F38285F0E448 /* ColorValue.swift */; };
+		3C96025D2388EBD76035B6F1 /* ColorStillApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFA5143C46E13C7DEB1E9E3C /* ColorStillApp.swift */; };
+		3CA867C1DF9BE651B9663889 /* ColorNamer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9301D9453D0FDE186C8343E5 /* ColorNamer.swift */; };
+		3EBE53BAF601978B5135BB9C /* SharedViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8080E0981F6DF525CDE80C9E /* SharedViews.swift */; };
+		40A0A6B64F5AE20B4F95C9FD /* ColorWorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7313732EA1C47285AF597F4 /* ColorWorkspaceView.swift */; };
+		43A441B3139A19CC31E44F54 /* MenuBarContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECDF76861821BB813C7DB8C5 /* MenuBarContent.swift */; };
+		4930D7A67C67F701CA6A66A2 /* CSSNamedColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = F23649356C1DF04A2C254075 /* CSSNamedColors.swift */; };
+		4EF6CAFD16EDFBCE33A757B9 /* FormatList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87E0453E18C99BF31E272D90 /* FormatList.swift */; };
+		5210E634677EFD71F4321CB8 /* ColorModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92BC2CFBC440B6F45566CBD8 /* ColorModels.swift */; };
+		53700B4C5BBF85E0D8D66FE0 /* DropletShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D3B687C9F594964131787A5 /* DropletShape.swift */; };
+		5BC074AD18BEBC847AF62688 /* SystemColorPanelBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EEFB7EA4C7AD2C3B0D6C735 /* SystemColorPanelBridge.swift */; };
+		61B7307765528DF5A3BA0CBF /* ColorEditState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E48EFEE12B54A6C4850C74A4 /* ColorEditState.swift */; };
+		779960FA01DC504DC0A67D8C /* PasteboardService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA8AB2AA433DB9E29762EDFC /* PasteboardService.swift */; };
+		78E91C8EA3E96DD3B44F37B5 /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F29D3B58D6A57BDC90BC93F /* LibraryStore.swift */; };
+		7A7643DE92A783CEFBAEA050 /* ColorSamplingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50AE4D01860BA2CD0D600969 /* ColorSamplingService.swift */; };
+		84D86945184305F563CC5162 /* CollectionViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A266827E43DEFA968D2E872 /* CollectionViews.swift */; };
+		892401B38D91A3CA7D2B2993 /* ColorSpecimen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BF2272DE2176FEB8616795D /* ColorSpecimen.swift */; };
+		89D91FCC9984F06F7C76523E /* ColorParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA8D2823BCB99756B4B70B76 /* ColorParser.swift */; };
+		95293F339C0C5768C48E0785 /* WindowServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6B5C3E2C5102FD503F7B78D /* WindowServices.swift */; };
+		9F47A5E851AF35F296F00D9A /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = AF4A25F3167930BB481276C3 /* AppIcon.icon */; };
+		A0253F32A5936F83EC9D592C /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = 016643A42B6DF99A2D717AED /* Library.swift */; };
+		A76A95A76D0B2942588C2942 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 062F3169E9B4D113E40C175F /* SettingsView.swift */; };
+		A91E85F2A5D87A13CE09D2A1 /* ContrastChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = D73825835729E3882BC5056F /* ContrastChecker.swift */; };
+		B3120E939A3D6DE3F6C4EF8F /* NumberText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80737EC364B24E28381F9754 /* NumberText.swift */; };
+		B8D344FF9BF2492F586CB537 /* libColorStillCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 4CEE124F7CE78191E43A6EA9 /* libColorStillCore.a */; };
+		BF883F4D1E03845E00605170 /* InstrumentPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A81857F5765A812EDA01D2A3 /* InstrumentPanel.swift */; };
+		C8B8C5B8975AE29CC64C8F45 /* AppCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 336D75B0661AFBBFBB5E8D87 /* AppCommands.swift */; };
+		CD52402CC32B49C80765E7DD /* MaclovingKit in Frameworks */ = {isa = PBXBuildFile; productRef = 8DBB0FE8C7CE4BE810ED6BDA /* MaclovingKit */; };
+		E2E7726077A6661239FE6B5A /* History.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11739ABDC6219A7BA3E702C6 /* History.swift */; };
+		E7D9B2B301571623E3572A24 /* MainWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C416ACA9B93906D5CD2F6C47 /* MainWindowView.swift */; };
+		E8CA5DAEA27628043B0A7733 /* InspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F36516CA04C1A1E1CE49592 /* InspectorView.swift */; };
+		F060F6EFE426D09E02B2A74B /* LibraryPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0436837234F65FD0E954387 /* LibraryPersistence.swift */; };
+		F348FC76271F95EC4DA117B9 /* Log.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CC68B2BD9F2C6D62D9A199 /* Log.swift */; };
+		F9DED0F510DA4221A761A8A9 /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42EED7F74D96A49D6B299504 /* Preferences.swift */; };
+		FAB0712E4754A377697ED96F /* ColorBridging.swift in Sources */ = {isa = PBXBuildFile; fileRef = 130589196CE49D72811E8D34 /* ColorBridging.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B29FF675784D252049091F97 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BAF0CB27F3B3E90CECF97014 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5B2943FE7FC0037B57E00EC8;
+			remoteInfo = ColorStillCore;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		016643A42B6DF99A2D717AED /* Library.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Library.swift; sourceTree = "<group>"; };
+		0353CECFA50F7BC5C114FAD6 /* ColorFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorFormatter.swift; sourceTree = "<group>"; };
+		062F3169E9B4D113E40C175F /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		0BF2272DE2176FEB8616795D /* ColorSpecimen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorSpecimen.swift; sourceTree = "<group>"; };
+		11739ABDC6219A7BA3E702C6 /* History.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = History.swift; sourceTree = "<group>"; };
+		130589196CE49D72811E8D34 /* ColorBridging.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorBridging.swift; sourceTree = "<group>"; };
+		1429784035EC480DB6B5B467 /* Benchmark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Benchmark.swift; sourceTree = "<group>"; };
+		1F29D3B58D6A57BDC90BC93F /* LibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryStore.swift; sourceTree = "<group>"; };
+		3335C114C57E674BA4EA067C /* ColorStill.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ColorStill.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		336D75B0661AFBBFBB5E8D87 /* AppCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCommands.swift; sourceTree = "<group>"; };
+		3EEFB7EA4C7AD2C3B0D6C735 /* SystemColorPanelBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemColorPanelBridge.swift; sourceTree = "<group>"; };
+		42EED7F74D96A49D6B299504 /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
+		44779E6CE319F38285F0E448 /* ColorValue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorValue.swift; sourceTree = "<group>"; };
+		4CEE124F7CE78191E43A6EA9 /* libColorStillCore.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libColorStillCore.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		50AE4D01860BA2CD0D600969 /* ColorSamplingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorSamplingService.swift; sourceTree = "<group>"; };
+		74CC68B2BD9F2C6D62D9A199 /* Log.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Log.swift; sourceTree = "<group>"; };
+		75024E7F425DFC393C012F35 /* Contrast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Contrast.swift; sourceTree = "<group>"; };
+		7580E3F30A6AF1500F5C6EA2 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		7D3B687C9F594964131787A5 /* DropletShape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropletShape.swift; sourceTree = "<group>"; };
+		80737EC364B24E28381F9754 /* NumberText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberText.swift; sourceTree = "<group>"; };
+		8080E0981F6DF525CDE80C9E /* SharedViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedViews.swift; sourceTree = "<group>"; };
+		87E0453E18C99BF31E272D90 /* FormatList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormatList.swift; sourceTree = "<group>"; };
+		892A1B5D7B63CE8ABF40353C /* ColorFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorFormat.swift; sourceTree = "<group>"; };
+		8A266827E43DEFA968D2E872 /* CollectionViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionViews.swift; sourceTree = "<group>"; };
+		92BC2CFBC440B6F45566CBD8 /* ColorModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorModels.swift; sourceTree = "<group>"; };
+		9301D9453D0FDE186C8343E5 /* ColorNamer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorNamer.swift; sourceTree = "<group>"; };
+		96D193DC28146CCFDB381AEB /* ColorMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorMath.swift; sourceTree = "<group>"; };
+		9F36516CA04C1A1E1CE49592 /* InspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InspectorView.swift; sourceTree = "<group>"; };
+		A81857F5765A812EDA01D2A3 /* InstrumentPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstrumentPanel.swift; sourceTree = "<group>"; };
+		AA8AB2AA433DB9E29762EDFC /* PasteboardService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasteboardService.swift; sourceTree = "<group>"; };
+		AF4A25F3167930BB481276C3 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		C416ACA9B93906D5CD2F6C47 /* MainWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindowView.swift; sourceTree = "<group>"; };
+		D6B5C3E2C5102FD503F7B78D /* WindowServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowServices.swift; sourceTree = "<group>"; };
+		D73825835729E3882BC5056F /* ContrastChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContrastChecker.swift; sourceTree = "<group>"; };
+		E0436837234F65FD0E954387 /* LibraryPersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryPersistence.swift; sourceTree = "<group>"; };
+		E48EFEE12B54A6C4850C74A4 /* ColorEditState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorEditState.swift; sourceTree = "<group>"; };
+		E7313732EA1C47285AF597F4 /* ColorWorkspaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorWorkspaceView.swift; sourceTree = "<group>"; };
+		EA118D339E3451DE6B84FC12 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		EA8D2823BCB99756B4B70B76 /* ColorParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorParser.swift; sourceTree = "<group>"; };
+		ECDF76861821BB813C7DB8C5 /* MenuBarContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarContent.swift; sourceTree = "<group>"; };
+		F23649356C1DF04A2C254075 /* CSSNamedColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSSNamedColors.swift; sourceTree = "<group>"; };
+		FFA5143C46E13C7DEB1E9E3C /* ColorStillApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorStillApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		502145BA9D8D1DC68E0512CC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8D344FF9BF2492F586CB537 /* libColorStillCore.a in Frameworks */,
+				CD52402CC32B49C80765E7DD /* MaclovingKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		059275F6179ABC6BBB6D325D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				50AE4D01860BA2CD0D600969 /* ColorSamplingService.swift */,
+				74CC68B2BD9F2C6D62D9A199 /* Log.swift */,
+				AA8AB2AA433DB9E29762EDFC /* PasteboardService.swift */,
+				3EEFB7EA4C7AD2C3B0D6C735 /* SystemColorPanelBridge.swift */,
+				D6B5C3E2C5102FD503F7B78D /* WindowServices.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		1A26CB2F52FE630FA9B03995 /* Workspace */ = {
+			isa = PBXGroup;
+			children = (
+				0BF2272DE2176FEB8616795D /* ColorSpecimen.swift */,
+				E7313732EA1C47285AF597F4 /* ColorWorkspaceView.swift */,
+				87E0453E18C99BF31E272D90 /* FormatList.swift */,
+				A81857F5765A812EDA01D2A3 /* InstrumentPanel.swift */,
+			);
+			path = Workspace;
+			sourceTree = "<group>";
+		};
+		1C8B515C0E82E56D6A79ADCC /* Inspector */ = {
+			isa = PBXGroup;
+			children = (
+				D73825835729E3882BC5056F /* ContrastChecker.swift */,
+				9F36516CA04C1A1E1CE49592 /* InspectorView.swift */,
+			);
+			path = Inspector;
+			sourceTree = "<group>";
+		};
+		1CA7EAFDE4E10820A46CBF3D /* Collections */ = {
+			isa = PBXGroup;
+			children = (
+				8A266827E43DEFA968D2E872 /* CollectionViews.swift */,
+			);
+			path = Collections;
+			sourceTree = "<group>";
+		};
+		1E51575306C72F538A5CA06A /* Stores */ = {
+			isa = PBXGroup;
+			children = (
+				7580E3F30A6AF1500F5C6EA2 /* AppModel.swift */,
+				1F29D3B58D6A57BDC90BC93F /* LibraryStore.swift */,
+				42EED7F74D96A49D6B299504 /* Preferences.swift */,
+			);
+			path = Stores;
+			sourceTree = "<group>";
+		};
+		232938B3CAED3BF642B15DFF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E48EFEE12B54A6C4850C74A4 /* ColorEditState.swift */,
+				892A1B5D7B63CE8ABF40353C /* ColorFormat.swift */,
+				92BC2CFBC440B6F45566CBD8 /* ColorModels.swift */,
+				44779E6CE319F38285F0E448 /* ColorValue.swift */,
+				016643A42B6DF99A2D717AED /* Library.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2989F5DAD205B4E96D9D6187 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AF4A25F3167930BB481276C3 /* AppIcon.icon */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		2FA5687DAE7AC2C4AA706A17 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0353CECFA50F7BC5C114FAD6 /* ColorFormatter.swift */,
+				9301D9453D0FDE186C8343E5 /* ColorNamer.swift */,
+				EA8D2823BCB99756B4B70B76 /* ColorParser.swift */,
+				75024E7F425DFC393C012F35 /* Contrast.swift */,
+				11739ABDC6219A7BA3E702C6 /* History.swift */,
+				E0436837234F65FD0E954387 /* LibraryPersistence.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		3B036D50E42A9E1165D5419F /* ColorStill */ = {
+			isa = PBXGroup;
+			children = (
+				F435B5DCC8DF6F262E40588B /* App */,
+				059275F6179ABC6BBB6D325D /* Services */,
+				1E51575306C72F538A5CA06A /* Stores */,
+				96BFAFF5B2398CDFFB0CB11F /* Support */,
+				EDE0018487306C98FB270358 /* Views */,
+			);
+			path = ColorStill;
+			sourceTree = "<group>";
+		};
+		3DC0EDF2996780ABCC136FE6 /* ColorStillCore */ = {
+			isa = PBXGroup;
+			children = (
+				232938B3CAED3BF642B15DFF /* Models */,
+				2FA5687DAE7AC2C4AA706A17 /* Services */,
+				D2A784E13836F2A398D10FB7 /* Support */,
+			);
+			path = ColorStillCore;
+			sourceTree = "<group>";
+		};
+		50BD45CEE50B7D54579EE313 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				3B036D50E42A9E1165D5419F /* ColorStill */,
+				3DC0EDF2996780ABCC136FE6 /* ColorStillCore */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		5A16F4752FB352B1323529B8 /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				7D3B687C9F594964131787A5 /* DropletShape.swift */,
+				ECDF76861821BB813C7DB8C5 /* MenuBarContent.swift */,
+			);
+			path = MenuBar;
+			sourceTree = "<group>";
+		};
+		66AFC9A9E17A93C69C427866 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				C416ACA9B93906D5CD2F6C47 /* MainWindowView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		96BFAFF5B2398CDFFB0CB11F /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				1429784035EC480DB6B5B467 /* Benchmark.swift */,
+				130589196CE49D72811E8D34 /* ColorBridging.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		9C1115AA8E312E79BF99B1B6 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				062F3169E9B4D113E40C175F /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		A22D140863A80AE4E8FAE358 = {
+			isa = PBXGroup;
+			children = (
+				2989F5DAD205B4E96D9D6187 /* Resources */,
+				50BD45CEE50B7D54579EE313 /* Sources */,
+				DD53F7959FB6B942C3AB26FE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D00502893CB15037504DF98C /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				8080E0981F6DF525CDE80C9E /* SharedViews.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		D2A784E13836F2A398D10FB7 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				96D193DC28146CCFDB381AEB /* ColorMath.swift */,
+				F23649356C1DF04A2C254075 /* CSSNamedColors.swift */,
+				80737EC364B24E28381F9754 /* NumberText.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		DD53F7959FB6B942C3AB26FE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3335C114C57E674BA4EA067C /* ColorStill.app */,
+				4CEE124F7CE78191E43A6EA9 /* libColorStillCore.a */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EDE0018487306C98FB270358 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1CA7EAFDE4E10820A46CBF3D /* Collections */,
+				1C8B515C0E82E56D6A79ADCC /* Inspector */,
+				66AFC9A9E17A93C69C427866 /* Main */,
+				5A16F4752FB352B1323529B8 /* MenuBar */,
+				9C1115AA8E312E79BF99B1B6 /* Settings */,
+				D00502893CB15037504DF98C /* Shared */,
+				1A26CB2F52FE630FA9B03995 /* Workspace */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F435B5DCC8DF6F262E40588B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				336D75B0661AFBBFBB5E8D87 /* AppCommands.swift */,
+				EA118D339E3451DE6B84FC12 /* AppDelegate.swift */,
+				FFA5143C46E13C7DEB1E9E3C /* ColorStillApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5B2943FE7FC0037B57E00EC8 /* ColorStillCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C1E3BB2F008FBF9AA64AE20 /* Build configuration list for PBXNativeTarget "ColorStillCore" */;
+			buildPhases = (
+				895AD4A70DE4C4A18BD9AB2D /* Sources */,
+				5B25ACA0E54969EE38C6962C /* Copy Swift Objective-C Interface Header */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ColorStillCore;
+			packageProductDependencies = (
+			);
+			productName = ColorStillCore;
+			productReference = 4CEE124F7CE78191E43A6EA9 /* libColorStillCore.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		6653773B3F46AB461D7BF5C4 /* ColorStill */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 320CFCCBF48EFFE2BE5AC4E5 /* Build configuration list for PBXNativeTarget "ColorStill" */;
+			buildPhases = (
+				10CDDDBC20C09EB50E83D5A7 /* Sources */,
+				39A95F5769C71F25C1FFC483 /* Resources */,
+				502145BA9D8D1DC68E0512CC /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1D20C714B634A6A646D51C6A /* PBXTargetDependency */,
+			);
+			name = ColorStill;
+			packageProductDependencies = (
+				8DBB0FE8C7CE4BE810ED6BDA /* MaclovingKit */,
+			);
+			productName = ColorStill;
+			productReference = 3335C114C57E674BA4EA067C /* ColorStill.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BAF0CB27F3B3E90CECF97014 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					5B2943FE7FC0037B57E00EC8 = {
+						ProvisioningStyle = Automatic;
+					};
+					6653773B3F46AB461D7BF5C4 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 41741E5B0660763BD288BAB0 /* Build configuration list for PBXProject "ColorStill" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A22D140863A80AE4E8FAE358;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				91DDF4226370A46E64F7AD36 /* XCRemoteSwiftPackageReference "MaclovingKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DD53F7959FB6B942C3AB26FE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5B2943FE7FC0037B57E00EC8 /* ColorStillCore */,
+				6653773B3F46AB461D7BF5C4 /* ColorStill */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		39A95F5769C71F25C1FFC483 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F47A5E851AF35F296F00D9A /* AppIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		5B25ACA0E54969EE38C6962C /* Copy Swift Objective-C Interface Header */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(DERIVED_SOURCES_DIR)/$(SWIFT_OBJC_INTERFACE_HEADER_NAME)",
+			);
+			name = "Copy Swift Objective-C Interface Header";
+			outputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/include/$(PRODUCT_MODULE_NAME)/$(SWIFT_OBJC_INTERFACE_HEADER_NAME)",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "ditto \"${SCRIPT_INPUT_FILE_0}\" \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		10CDDDBC20C09EB50E83D5A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C8B8C5B8975AE29CC64C8F45 /* AppCommands.swift in Sources */,
+				29458206169912B80CD1FBFE /* AppDelegate.swift in Sources */,
+				19DC534F627C685D503D77FC /* AppModel.swift in Sources */,
+				0233A2B6B496A83F9379B5FF /* Benchmark.swift in Sources */,
+				84D86945184305F563CC5162 /* CollectionViews.swift in Sources */,
+				FAB0712E4754A377697ED96F /* ColorBridging.swift in Sources */,
+				7A7643DE92A783CEFBAEA050 /* ColorSamplingService.swift in Sources */,
+				892401B38D91A3CA7D2B2993 /* ColorSpecimen.swift in Sources */,
+				3C96025D2388EBD76035B6F1 /* ColorStillApp.swift in Sources */,
+				40A0A6B64F5AE20B4F95C9FD /* ColorWorkspaceView.swift in Sources */,
+				A91E85F2A5D87A13CE09D2A1 /* ContrastChecker.swift in Sources */,
+				53700B4C5BBF85E0D8D66FE0 /* DropletShape.swift in Sources */,
+				4EF6CAFD16EDFBCE33A757B9 /* FormatList.swift in Sources */,
+				E8CA5DAEA27628043B0A7733 /* InspectorView.swift in Sources */,
+				BF883F4D1E03845E00605170 /* InstrumentPanel.swift in Sources */,
+				78E91C8EA3E96DD3B44F37B5 /* LibraryStore.swift in Sources */,
+				F348FC76271F95EC4DA117B9 /* Log.swift in Sources */,
+				E7D9B2B301571623E3572A24 /* MainWindowView.swift in Sources */,
+				43A441B3139A19CC31E44F54 /* MenuBarContent.swift in Sources */,
+				779960FA01DC504DC0A67D8C /* PasteboardService.swift in Sources */,
+				F9DED0F510DA4221A761A8A9 /* Preferences.swift in Sources */,
+				A76A95A76D0B2942588C2942 /* SettingsView.swift in Sources */,
+				3EBE53BAF601978B5135BB9C /* SharedViews.swift in Sources */,
+				5BC074AD18BEBC847AF62688 /* SystemColorPanelBridge.swift in Sources */,
+				95293F339C0C5768C48E0785 /* WindowServices.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		895AD4A70DE4C4A18BD9AB2D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4930D7A67C67F701CA6A66A2 /* CSSNamedColors.swift in Sources */,
+				61B7307765528DF5A3BA0CBF /* ColorEditState.swift in Sources */,
+				16EB7884759AE826445DBC41 /* ColorFormat.swift in Sources */,
+				076F45E9B812EA461C9011FA /* ColorFormatter.swift in Sources */,
+				2345F9985D2434BEB993006B /* ColorMath.swift in Sources */,
+				5210E634677EFD71F4321CB8 /* ColorModels.swift in Sources */,
+				3CA867C1DF9BE651B9663889 /* ColorNamer.swift in Sources */,
+				89D91FCC9984F06F7C76523E /* ColorParser.swift in Sources */,
+				2F2B335B26516F2428E31A93 /* ColorValue.swift in Sources */,
+				1A6EE5572671EE22DC5FC31A /* Contrast.swift in Sources */,
+				E2E7726077A6661239FE6B5A /* History.swift in Sources */,
+				A0253F32A5936F83EC9D592C /* Library.swift in Sources */,
+				F060F6EFE426D09E02B2A74B /* LibraryPersistence.swift in Sources */,
+				B3120E939A3D6DE3F6C4EF8F /* NumberText.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1D20C714B634A6A646D51C6A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5B2943FE7FC0037B57E00EC8 /* ColorStillCore */;
+			targetProxy = B29FF675784D252049091F97 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00536BBE6124677FB8D77DEA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.ColorStillCore;
+				PRODUCT_NAME = ColorStillCore;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		206575915FF3C43F2BBA7649 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.colorstill;
+				PRODUCT_NAME = ColorStill;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		31185D1C6E2FE2D211FB4EF4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.4.3;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		867E5291824C90B7F2F9D148 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.4.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		ABAB0081E535B6C6A3694499 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.ColorStillCore;
+				PRODUCT_NAME = ColorStillCore;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		B79E20DDE45C67FAA66BD886 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.colorstill;
+				PRODUCT_NAME = ColorStill;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		320CFCCBF48EFFE2BE5AC4E5 /* Build configuration list for PBXNativeTarget "ColorStill" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B79E20DDE45C67FAA66BD886 /* Debug */,
+				206575915FF3C43F2BBA7649 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		41741E5B0660763BD288BAB0 /* Build configuration list for PBXProject "ColorStill" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				31185D1C6E2FE2D211FB4EF4 /* Debug */,
+				867E5291824C90B7F2F9D148 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4C1E3BB2F008FBF9AA64AE20 /* Build configuration list for PBXNativeTarget "ColorStillCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00536BBE6124677FB8D77DEA /* Debug */,
+				ABAB0081E535B6C6A3694499 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		91DDF4226370A46E64F7AD36 /* XCRemoteSwiftPackageReference "MaclovingKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/maclovingapp-org/macloving-kit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8DBB0FE8C7CE4BE810ED6BDA /* MaclovingKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 91DDF4226370A46E64F7AD36 /* XCRemoteSwiftPackageReference "MaclovingKit" */;
+			productName = MaclovingKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = BAF0CB27F3B3E90CECF97014 /* Project object */;
+}

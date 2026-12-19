@@ -1,0 +1,65 @@
+# The release app for Macloving (macloving.app). Regenerate ColorStill.xcodeproj with `xcodegen` after
+# changing this file; the generated project is committed because the release pipeline builds it.
+# Day-to-day builds still use script/build_and_run.sh (SwiftPM, without MaclovingKit).
+name: ColorStill
+options:
+  bundleIdPrefix: com.macloving
+  deploymentTarget:
+    macOS: "15.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "15.0"
+    MARKETING_VERSION: "1.4.3"
+    CURRENT_PROJECT_VERSION: "1"
+    # Apple silicon only, in every configuration.
+    ARCHS: arm64
+packages:
+  MaclovingKit:
+    url: https://github.com/maclovingapp-org/macloving-kit
+    from: 1.0.0
+targets:
+  ColorStillCore:
+    type: library.static
+    platform: macOS
+    sources: [Sources/ColorStillCore]
+    settings:
+      base:
+        PRODUCT_NAME: ColorStillCore
+        SKIP_INSTALL: YES
+  ColorStill:
+    type: application
+    platform: macOS
+    sources:
+      - Sources/ColorStill
+      - path: Resources/AppIcon.icon
+        buildPhase: resources
+    dependencies:
+      - target: ColorStillCore
+      - package: MaclovingKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.macloving.colorstill
+        PRODUCT_NAME: ColorStill
+        INFOPLIST_FILE: Resources/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_HARDENED_RUNTIME: YES
+        COMBINE_HIDPI_IMAGES: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks"
+schemes:
+  ColorStill:
+    build:
+      targets:
+        ColorStill: all
+      # Sparkle and the Swift back-deployment libraries ship Universal. Runs after Xcode has copied the
+      # Swift libraries and signed the app (also for archives).
+      postActions:
+        - name: Thin embedded frameworks to arm64
+          script: '"$SRCROOT/script/thin-frameworks.sh"'
+          settingsTarget: ColorStill
+    archive:
+      config: Release
