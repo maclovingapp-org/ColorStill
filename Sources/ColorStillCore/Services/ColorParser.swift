@@ -19,7 +19,11 @@ public enum ColorParseError: Error, Equatable, Sendable {
 /// `hsl()`/`hsla()`, `hsb()`/`hsv()`, `oklch()`, `color(srgb|display-p3 …)`, CSS named colors,
 /// and bare component lists such as `255, 136, 0` or `32°, 100%, 50%`.
 public enum ColorParser {
+    /// Longer than any color notation. ⌘V parses whatever is on the clipboard, on the main thread.
+    static let maxInputLength = 1_024
+
     public static func parse(_ input: String) throws(ColorParseError) -> ColorValue {
+        guard input.utf8.prefix(maxInputLength + 1).count <= maxInputLength else { throw .unrecognized }
         var text = input.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
         while text.hasSuffix(";") { text.removeLast() }
         text = text.trimmingCharacters(in: .whitespaces)

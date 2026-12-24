@@ -396,7 +396,7 @@
 			mainGroup = A22D140863A80AE4E8FAE358;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				91DDF4226370A46E64F7AD36 /* XCRemoteSwiftPackageReference "MaclovingKit" */,
+				4FCE229CD1A9A1E30BCDE1AC /* XCRemoteSwiftPackageReference "MaclovingKit" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = DD53F7959FB6B942C3AB26FE /* Products */;
@@ -594,7 +594,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 1.4.3;
+				MARKETING_VERSION = 1.4.4;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -656,7 +656,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 1.4.3;
+				MARKETING_VERSION = 1.4.4;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -734,7 +734,7 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		91DDF4226370A46E64F7AD36 /* XCRemoteSwiftPackageReference "MaclovingKit" */ = {
+		4FCE229CD1A9A1E30BCDE1AC /* XCRemoteSwiftPackageReference "MaclovingKit" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/maclovingapp-org/macloving-kit";
 			requirement = {
@@ -747,7 +747,7 @@
 /* Begin XCSwiftPackageProductDependency section */
 		8DBB0FE8C7CE4BE810ED6BDA /* MaclovingKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 91DDF4226370A46E64F7AD36 /* XCRemoteSwiftPackageReference "MaclovingKit" */;
+			package = 4FCE229CD1A9A1E30BCDE1AC /* XCRemoteSwiftPackageReference "MaclovingKit" */;
 			productName = MaclovingKit;
 		};
 /* End XCSwiftPackageProductDependency section */

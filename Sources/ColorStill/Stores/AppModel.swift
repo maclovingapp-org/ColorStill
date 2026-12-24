@@ -75,6 +75,8 @@ final class AppModel {
     @ObservationIgnored let colorPanel = SystemColorPanelBridge()
     @ObservationIgnored private let sampler = ColorSamplingService()
     @ObservationIgnored private var editCommitTask: Task<Void, Never>?
+    /// An edit that hasn't reached the library yet, because it may still be changing.
+    @ObservationIgnored private var hasUncommittedEdit = false
     @ObservationIgnored private var feedbackTask: Task<Void, Never>?
     @ObservationIgnored private var noticeTask: Task<Void, Never>?
     @ObservationIgnored private var isReceivingPanelChange = false
@@ -119,6 +121,7 @@ final class AppModel {
     /// `record: false` is used when choosing a color that is already shown in the recent-colors strip.
     func apply(_ color: ColorValue, source: ColorSource, spaceName: String? = nil, record: Bool = true) {
         editCommitTask?.cancel()
+        hasUncommittedEdit = false
         colorTransition &+= 1
         edit.setColor(color)
         currentSource = source
@@ -139,12 +142,21 @@ final class AppModel {
         hasColor = true
         if source != .colorPanel { colorPanel.push(edit.color, for: .currentColor) }
         editCommitTask?.cancel()
+        hasUncommittedEdit = true
         editCommitTask = Task { [weak self] in
             try? await Task.sleep(for: .milliseconds(900))
-            guard !Task.isCancelled, let self else { return }
-            self.library.record(self.edit.color, source: .edited)
-            self.persistCurrent()
+            guard !Task.isCancelled else { return }
+            self?.commitEdit()
         }
+    }
+
+    /// Records an edit that is still waiting to settle. Also called when quitting, so the last change isn't lost.
+    func commitEdit() {
+        editCommitTask?.cancel()
+        guard hasUncommittedEdit else { return }
+        hasUncommittedEdit = false
+        library.record(edit.color, source: .edited)
+        persistCurrent()
     }
 
     /// Parses typed text (HEX field). Returns an error for inline display instead of throwing.

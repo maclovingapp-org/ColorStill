@@ -2,6 +2,12 @@
 
 All notable changes to ColorStill. Versions follow [Semantic Versioning](https://semver.org): **major** for breaking or data-format changes, **minor** for new features, **patch** for fixes and polish. The build number (`CFBundleVersion`) is set automatically from the Git commit count.
 
+## [1.4.4] - 2026-12-24
+
+- Pasting a huge amount of text no longer freezes ColorStill.
+- An edit made just before you quit is saved.
+- The About window has a new look.
+
 ## [1.4.3] - 2026-11-04
 
 - Now built for Apple silicon Macs.
